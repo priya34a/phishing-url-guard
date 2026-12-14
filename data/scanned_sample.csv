@@ -1,0 +1,11 @@
+url,prediction,phishing_probability,risk_tier,reasons
+https://www.google.com,Legitimate,0.02,Low Risk,Lexical/structural pattern mein koi bada suspicious signal nahi mila
+https://www.youtube.com,Legitimate,0.0173,Low Risk,Lexical/structural pattern mein koi bada suspicious signal nahi mila
+https://www.facebook.com,Legitimate,0.0149,Low Risk,Lexical/structural pattern mein koi bada suspicious signal nahi mila
+https://www.baidu.com,Legitimate,0.0208,Low Risk,Lexical/structural pattern mein koi bada suspicious signal nahi mila
+https://www.wikipedia.org,Legitimate,0.0139,Low Risk,Lexical/structural pattern mein koi bada suspicious signal nahi mila
+https://www.reddit.com,Legitimate,0.019,Low Risk,Lexical/structural pattern mein koi bada suspicious signal nahi mila
+https://www.yahoo.com,Legitimate,0.0221,Low Risk,Lexical/structural pattern mein koi bada suspicious signal nahi mila
+https://www.google.co.in,Legitimate,0.0137,Low Risk,Lexical/structural pattern mein koi bada suspicious signal nahi mila
+https://www.qq.com,Legitimate,0.0312,Low Risk,Lexical/structural pattern mein koi bada suspicious signal nahi mila
+https://www.amazon.com,Legitimate,0.0196,Low Risk,Lexical/structural pattern mein koi bada suspicious signal nahi mila
